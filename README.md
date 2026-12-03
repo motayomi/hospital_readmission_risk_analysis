@@ -1,4 +1,4 @@
-# <p align="center">HOSPITAL READMISSION RISK ANANLYSISI</p>
+# <p align="center">HOSPITAL READMISSION RISK ANANLYSIS</p>
 # <p align="center">![Pic](https://static.vecteezy.com/system/resources/previews/025/756/283/non_2x/flat-design-healthcare-hospital-icon-medical-concept-with-hospital-building-vector.jpg)</p>
 
 
